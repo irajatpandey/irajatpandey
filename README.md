@@ -15,7 +15,7 @@
 I build resilient, automated cloud-native infrastructure, developer platforms, and Kubernetes controllers.
 
 - 🔭 Currently focused on **Cloud Native Architectures, Kubernetes Operators, and Developer Tooling** in **Go**.
-- 🛠️ Active **CNCF open-source contributor** ([KubeVirt](https://github.com/kubevirt/kubevirt), [k8gb](https://github.com/k8gb-io/k8gb)).
+- 🛠️ Active **CNCF open-source contributor** ([KubeVirt](https://github.com/kubevirt/kubevirt), [OpenCost](https://github.com/opencost/opencost), [k8gb](https://github.com/k8gb-io/k8gb)).
 - ⚙️ Passionate about **GitOps, secure CI/CD pipelines (SLSA, Cosign, Scorecard)**, and Infrastructure as Code.
 - 💬 Ask me about **Kubernetes, Terraform, Go, AWS, or CI/CD Automation**.
 
@@ -83,6 +83,7 @@ I build resilient, automated cloud-native infrastructure, developer platforms, a
 ### 🚀 Featured Projects & Open Source
 
 - 🔹 **[KubeVirt (CNCF)](https://github.com/kubevirt/kubevirt)**: Hardened CI `cluster-sync` image pushes against transient registry errors and rate limits by adding a reusable exponential-backoff retry helper (`run_with_retry`) across Bazel image push scripts. ([PR #19831](https://github.com/kubevirt/kubevirt/pull/19831))
+- 🔹 **[OpenCost (CNCF)](https://github.com/opencost/opencost)**: Eliminated in-place node label mutation in DigitalOcean pricing keys (`DOKS.GetKey`) and made `GenericStore.Replace` atomic in `clustercache` so concurrent readers always see complete store snapshots. ([PR #4196](https://github.com/opencost/opencost/pull/4196))
 - 🔹 **[k8gb (CNCF)](https://github.com/k8gb-io/k8gb)**: Open-source contributor to Kubernetes Global Balancer. Improved Helm OCI release automation by implementing targeted chart publishing and Cosign signing, with version validation, workflow hardening, and historical chart backfill support. ([PR #2568](https://github.com/k8gb-io/k8gb/pull/2568))
 - 🔹 **[eks-web-cli](https://github.com/irajatpandey/eks-web-cli)**: Lightweight, secure Web CLI for AWS EKS enforcing application-level namespace isolation.
 - 🔹 **[ai-log-analyzer](https://github.com/irajatpandey/ai-log-analyzer)**: Automated log analysis and error diagnostic tooling powered by AI.
